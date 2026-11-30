@@ -28,9 +28,10 @@ This file is made for working with AI purposes.
  - **Typing**: Avoid the use of `any` as data type. Use interfaces or strict typing.
  - **Software engineering principles**: Use don't repeat yourself and try to keep this project as scalable as possible because it may have some features in the future.
  - **Documentation practices**: Be concise, specific and value dense. Write that way so a new developer or technical recruiter can understand this project. Don't assume your audience is an expert in the area you're writing about, try to be as human-readable as posible. Also have a version of the documentation in Spanish.
+ - **Comments**: Don't write any comment that repeat what code does. Write down only the reason why, and only when it's not seen in the code.
 
 ## 6. Boundaries
  - **Ask first**: You're free to write in the `docs/` directory, but before you modify any code, ask first and show me the changes you're going to do.
  - **Never do**: Write files and codes in `src/` in a mayor way.
  - **Documentation and testing**: All documentation (both in English and Spanish) should go in the `docs` directory. The `tests/` should go there.
- - **Commits**: Write concise and explanatory messages to the commits and never push if I don't authorize you first or unless I ask for it. When you do a push, first show me the changes done and ask me first for authorization. Also, `main` is the branch name.
+ - **Commits**: Write concise and explanatory messages to the commits and when you do a push, first show me the changes done and ask me first for authorization. Also, `main` is the branch name.
