@@ -16,6 +16,12 @@ COPY pnpm-workspace.yaml ./
 # Approve all build scripts so pnpm install can proceed
 RUN CI=true pnpm approve-builds --all --yes
 
+# Run clear cache
+RUN CI=true pnpm cache prune
+
+# Run clear packages not being used
+RUN CI=true pnpm store prune
+
 # Install dependencies (no lockfile changes needed since we approved builds)
 RUN CI=true pnpm install --no-frozen-lockfile
 
