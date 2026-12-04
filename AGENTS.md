@@ -31,7 +31,7 @@ This file is made for working with AI purposes.
  - **Comments**: Don't write any comment that repeat what code does. Write down only the reason why, and only when it's not seen in the code.
 
 ## 6. Boundaries
- - **Ask first**: You're free to write in the `docs/` directory, but before you modify any code, ask first and show me the changes you're going to do.
+ - **Ask first**: You're free to write in the `docs/` directory, but before you modify any code, ask first and show me the changes you're going to do. After doing changes, ask first for a commit and/or push.
  - **Never do**: Write files and codes in `src/` in a mayor way.
  - **Documentation and testing**: All documentation (both in English and Spanish) should go in the `docs` directory. The `tests/` should go there.
  - **Commits**: Write concise and explanatory messages to the commits and when you do a push, first show me the changes done and ask me first for authorization. Also, `main` is the branch name.
