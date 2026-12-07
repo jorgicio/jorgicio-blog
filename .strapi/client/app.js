@@ -6,6 +6,8 @@ import "./styles.css";
 import i18N from "@strapi/i18n/strapi-admin";
 import usersPermissions from "@strapi/plugin-users-permissions/strapi-admin";
 import comments from "strapi-plugin-comments/strapi-admin";
+import betterBlocks from "@qkix/strapi-plugin-better-blocks/strapi-admin";
+import publisher from "strapi-plugin-publisher/strapi-admin";
 import { renderAdmin } from "@strapi/strapi/admin";
 
 import customisations from "../../src/admin/app.js";
@@ -17,5 +19,7 @@ renderAdmin(document.getElementById("strapi"), {
     i18n: i18N,
     "users-permissions": usersPermissions,
     comments: comments,
+    "better-blocks": betterBlocks,
+    publisher: publisher,
   },
 });
