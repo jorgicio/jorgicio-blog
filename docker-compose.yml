@@ -53,6 +53,20 @@ services:
     # Run Strapi in dev mode (watch mode)
     command: ["pnpm", "develop"]
 
+    # Probe Strapi's built-in /_health endpoint (returns 204 when ready).
+    # Uses node's fetch since the image may not ship curl; in dev mode the
+    # start_period covers the initial TS compile before the server listens.
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - fetch('http://127.0.0.1:1337/_health').then(r=>process.exit(r.status===204?0:1)).catch(()=>process.exit(1))
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 90s
+
 volumes:
   pgdata:
     driver: local
