@@ -112,3 +112,6 @@ exports
 dist
 build
 .strapi-updater.json
+
+# Node Version Manager
+.nvmrc
