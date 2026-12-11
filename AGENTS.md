@@ -2,7 +2,7 @@ This file is made for working with AI purposes.
 
 ## 1. Project description
  - **Goal**: This is the backend of my website, which uses Strapi to create blog posts.
- - **Tech stack**: Strapi 5, JavaScript, TypeScript 7, NodeJS 24 LTS, pnpm, PostgreSQL 15, Docker.
+ - **Tech stack**: Strapi 5, JavaScript, TypeScript 7, NodeJS 24 LTS, pnpm, PostgreSQL 15, Docker, Zsh as shell.
  - **Architecture**: Component-driven, Server-Rendered API, headless CMS, service/composable data layer.
  
 ## 2. Key commands
@@ -36,3 +36,4 @@ This file is made for working with AI purposes.
  - **Never do**: Write files in `src/` unless it's strictly necessary or I clearly ask for it.
  - **Documentation**: All documentation (both in English and Spanish) should go in the `docs` directory.
  - **Commits**: Write concise and explanatory messages to the commits and when you do a push, first show me the changes done and ask me first for authorization. Also, `main` is the branch name.
+ - **Commands**: Please show me every command you do every time you do some task (i.e. commits, pushs, etc.).
