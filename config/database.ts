@@ -1,7 +1,8 @@
-const path = require('path');
+import path from 'path';
+import type { Core } from '@strapi/strapi';
 
-module.exports = ({ env }) => {
-  const client = env('DATABASE_CLIENT', 'sqlite');
+export default ({ env }: Core.Config.Shared.ConfigParams): Core.Config.Database => {
+  const client = env('DATABASE_CLIENT', 'sqlite') as Core.Config.Database['connection']['client'];
 
   const connections = {
     mysql: {
@@ -85,8 +86,10 @@ module.exports = ({ env }) => {
   return {
     connection: {
       client,
-      ...connections[client],
+      ...connections[client as keyof typeof connections],
       acquireConnectionTimeout: env.int('DATABASE_CONNECTION_TIMEOUT', 60000),
-    },
+      // The client is chosen at runtime from env, so the discriminated union of
+      // per-client connection shapes cannot be narrowed statically here.
+    } as Core.Config.Database['connection'],
   };
 };

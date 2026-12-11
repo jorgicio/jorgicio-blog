@@ -1,4 +1,6 @@
-module.exports = [
+import type { Core } from '@strapi/strapi';
+
+export default [
   'strapi::errors',
   'strapi::security',
   'strapi::cors',
@@ -9,4 +11,4 @@ module.exports = [
   'strapi::session',
   'strapi::favicon',
   'strapi::public',
-];
+] satisfies Core.Config.Middlewares;
