@@ -34,7 +34,8 @@
     "strapi-plugin-comments": "^3.2.6",
     "styled-components": "^6.6.0",
     "@qkix/strapi-plugin-better-blocks":"^0.25",
-    "strapi-plugin-publisher":"^2.3"
+    "strapi-plugin-publisher":"^2.3",
+    "strapi-auto-slug": "^1.0.11"
   },
   "author": {
     "name": "Jorgicio"

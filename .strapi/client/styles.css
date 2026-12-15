@@ -108,6 +108,14 @@
 @source not "/app/node_modules/.pnpm/strapi-plugin-publisher@2.3.0_145104b261e3a3e8cb075c5a6823d84c/node_modules/strapi-plugin-publisher/dist/admin/**/*.stories.*";
 @source not "/app/node_modules/.pnpm/strapi-plugin-publisher@2.3.0_145104b261e3a3e8cb075c5a6823d84c/node_modules/strapi-plugin-publisher/dist/admin/**/*.d.ts";
 @source not "/app/node_modules/.pnpm/strapi-plugin-publisher@2.3.0_145104b261e3a3e8cb075c5a6823d84c/node_modules/strapi-plugin-publisher/dist/admin/**/*.map";
+@source "/app/node_modules/.pnpm/strapi-auto-slug@1.0.11_94b973710f6f25ba72d709c35ec8f7d6/node_modules/strapi-auto-slug/admin/src";
+@source not "/app/node_modules/.pnpm/strapi-auto-slug@1.0.11_94b973710f6f25ba72d709c35ec8f7d6/node_modules/strapi-auto-slug/admin/src/**/node_modules/**";
+@source not "/app/node_modules/.pnpm/strapi-auto-slug@1.0.11_94b973710f6f25ba72d709c35ec8f7d6/node_modules/strapi-auto-slug/admin/src/**/__tests__/**";
+@source not "/app/node_modules/.pnpm/strapi-auto-slug@1.0.11_94b973710f6f25ba72d709c35ec8f7d6/node_modules/strapi-auto-slug/admin/src/**/*.test.*";
+@source not "/app/node_modules/.pnpm/strapi-auto-slug@1.0.11_94b973710f6f25ba72d709c35ec8f7d6/node_modules/strapi-auto-slug/admin/src/**/*.spec.*";
+@source not "/app/node_modules/.pnpm/strapi-auto-slug@1.0.11_94b973710f6f25ba72d709c35ec8f7d6/node_modules/strapi-auto-slug/admin/src/**/*.stories.*";
+@source not "/app/node_modules/.pnpm/strapi-auto-slug@1.0.11_94b973710f6f25ba72d709c35ec8f7d6/node_modules/strapi-auto-slug/admin/src/**/*.d.ts";
+@source not "/app/node_modules/.pnpm/strapi-auto-slug@1.0.11_94b973710f6f25ba72d709c35ec8f7d6/node_modules/strapi-auto-slug/admin/src/**/*.map";
 @source "/app/src/admin";
 @source not "/app/src/admin/**/node_modules/**";
 @source not "/app/src/admin/**/__tests__/**";

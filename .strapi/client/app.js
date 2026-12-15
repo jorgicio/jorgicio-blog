@@ -8,6 +8,7 @@ import usersPermissions from "@strapi/plugin-users-permissions/strapi-admin";
 import comments from "strapi-plugin-comments/strapi-admin";
 import betterBlocks from "@qkix/strapi-plugin-better-blocks/strapi-admin";
 import publisher from "strapi-plugin-publisher/strapi-admin";
+import autoSlug from "strapi-auto-slug/strapi-admin";
 import { renderAdmin } from "@strapi/strapi/admin";
 
 import customisations from "../../src/admin/app.ts";
@@ -21,5 +22,6 @@ renderAdmin(document.getElementById("strapi"), {
     comments: comments,
     "better-blocks": betterBlocks,
     publisher: publisher,
+    "auto-slug": autoSlug,
   },
 });

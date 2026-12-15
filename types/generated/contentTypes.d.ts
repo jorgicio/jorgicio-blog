@@ -506,6 +506,18 @@ export interface ApiArticleArticle extends Struct.CollectionTypeSchema {
     > &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
+    slug: Schema.Attribute.String &
+      Schema.Attribute.CustomField<
+        'plugin::auto-slug.slug',
+        {
+          autoGenerateIfEmpty: true;
+          autoGenerateOnCreate: true;
+          preserveOnEdit: true;
+          sourceField: 'title';
+          stopOnManualEdit: true;
+          unique: true;
+        }
+      >;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &

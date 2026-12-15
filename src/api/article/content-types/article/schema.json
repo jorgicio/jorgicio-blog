@@ -38,6 +38,18 @@
     },
     "author": {
       "type": "string"
+    },
+    "slug": {
+      "type": "customField",
+      "customField": "plugin::auto-slug.slug",
+      "options": {
+        "unique": true,
+        "autoGenerateOnCreate": true,
+        "stopOnManualEdit": true,
+        "preserveOnEdit": true,
+        "autoGenerateIfEmpty": true,
+        "sourceField": "title"
+      }
     }
   }
 }
