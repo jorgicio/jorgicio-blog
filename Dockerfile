@@ -2,10 +2,10 @@
 # -------------------------------------------------
 # 1️⃣  Build stage – install deps & copy source
 # -------------------------------------------------
-FROM node:24-alpine AS base
+FROM node:26-alpine AS base
 
-# Enable corepack so we can use pnpm (Node 24 includes corepack)
-RUN corepack enable && corepack prepare pnpm@latest --activate
+# pnpm is not bundled in Node 26 Alpine; install it via apk
+RUN apk add --no-cache pnpm
 
 WORKDIR /app
 
