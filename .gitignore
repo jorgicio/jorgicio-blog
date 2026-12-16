@@ -115,3 +115,5 @@ build
 
 # Node Version Manager
 .nvmrc
+
+.pnpm-store
