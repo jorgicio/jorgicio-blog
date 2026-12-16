@@ -12,30 +12,30 @@
     "keys": "strapi-keys -- --generate"
   },
   "devDependencies": {
-    "@strapi/typescript-utils": "^5.66",
-    "@swc/core": "^1.16.22",
+    "@strapi/typescript-utils": "^5.67.0",
+    "@swc/core": "^1.16.31",
     "core-js-pure": "^3.51.0",
     "esbuild": "^0.28.2",
-    "strapi-keys": "^1.0.0",
-    "typescript": "^7.0"
+    "strapi-keys": "^1.2.4",
+    "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@strapi/admin": "^5.66.0",
-    "@strapi/design-system": "^2.3.1",
-    "@strapi/i18n": "^5.66.0",
-    "@strapi/icons": "^2.3.1",
-    "@strapi/plugin-users-permissions": "^5.66.0",
-    "@strapi/strapi": "^5.66.0",
-    "pg": "^8.11.1",
+    "@qkix/strapi-plugin-better-blocks": "^0.25.2",
+    "@strapi/admin": "^5.67.0",
+    "@strapi/design-system": "^2.6.0",
+    "@strapi/i18n": "^5.67.0",
+    "@strapi/icons": "^2.6.0",
+    "@strapi/plugin-users-permissions": "^5.67.0",
+    "@strapi/strapi": "^5.67.0",
+    "pg": "^8.23.1",
     "prismjs": "^1.30.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.30.6",
+    "strapi-auto-slug": "^1.0.11",
     "strapi-plugin-comments": "^3.2.6",
-    "styled-components": "^6.6.0",
-    "@qkix/strapi-plugin-better-blocks":"^0.25",
-    "strapi-plugin-publisher":"^2.3",
-    "strapi-auto-slug": "^1.0.11"
+    "strapi-plugin-publisher": "^2.3.0",
+    "styled-components": "^6.7.0"
   },
   "author": {
     "name": "Jorgicio"
